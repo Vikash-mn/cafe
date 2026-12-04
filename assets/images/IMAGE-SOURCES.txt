@@ -1,0 +1,13 @@
+CUP2EAT demo storefront image sources
+
+The local image files below were downloaded from Unsplash and resized for this frontend demo.
+Unsplash license: https://unsplash.com/license
+
+berry-smoothie.jpg — https://unsplash.com/s/photos/berry-smoothie
+mango-blend.jpg — https://unsplash.com/s/photos/mango-smoothie
+matcha-cloud.jpg — https://unsplash.com/id/foto/minuman-duduk-di-atas-meja-kayu-uw2yBFqLGMs
+green-grove.jpg — https://unsplash.com/photos/a-green-smoothie-with-an-orange-slice-and-a-straw-qlWfxFXl15I
+strawberry-cream.jpg — https://unsplash.com/photos/strawberry-shake-in-clear-drinking-glass-n73TTunlskE
+strawberry-shake.jpg — https://unsplash.com/de/fotos/erdbeer-shake-im-klaren-trinkglas-rwBJaJdesGg
+coffee-cocoa.jpg — https://unsplash.com/s/photos/iced-coffee
+berry-smoothie-detail.jpg — https://unsplash.com/ko/%EC%82%AC%EC%A7%84/%EB%94%B8%EA%B8%B0-%EC%89%90%EC%9D%B4%ED%81%AC%EA%B0%80-%EC%9E%88%EB%8A%94-%ED%88%AC%EB%AA%85-%EC%9C%A0%EB%A6%AC-%EC%BB%B5-6fYh2Nqjhxk
